@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trowel Paint Colors - PerfectCoat Paints</title>
+  <link rel="stylesheet" href="styles1.css">
+  <style>
+    .image-section {
+      padding: 40px;
+      text-align: center;
+    }
+    .color-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .back-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: teal;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="logo.jpeg" alt="Prime Flush Logo">
+    </div>
+
+    <!-- MENU -->
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="index(1).html">Products</a>
+      <a href="index(2).html">About Us</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+</header>
+
+<section class="image-section">
+  <h1>Trowel Paint Colors</h1>
+  <img src="trowelmain.PNG" alt="Trowel Paint Colors" class="color-image">
+  <br>
+  <button class="back-btn" onclick="window.history.back()">Back to Products</button>
+</section>
+
+<script src="script1.js"></script>
+</body>
+</html>
+

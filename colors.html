@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paint Colors - PerfectCoat Paints</title>
+  <link rel="stylesheet" href="styles1.css">
+  <style>
+    .colors-section {
+      padding: 40px;
+      text-align: center;
+    }
+    .color-category {
+      margin-bottom: 40px;
+    }
+    .color-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .color-swatch {
+      width: 100px;
+      height: 100px;
+      border-radius: 10px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+    .color-swatch:hover {
+      transform: scale(1.1);
+    }
+    .back-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: teal;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+    .back-btn:hover {
+      background: #005f6e;
+    }
+    
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .colors-section {
+        padding: 20px;
+      }
+      .color-swatch {
+        width: 80px;
+        height: 80px;
+      }
+      .color-grid {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <img src="logo.jpeg" alt="PerfectCoat Logo">
+    </div>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="index(1).html">Products</a>
+      <a href="index(2).html">About Us</a>
+      <a href="index(3).html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+</header>
+
+<section class="colors-section">
+  <h1>Available Paint Colors</h1>
+
+  <div class="color-category">
+    <h2>Acrylic Texture Finish</h2>
+    <div class="color-grid">
+      <img src="image4.jpeg" alt="Acrylic Texture Finish" class="color-swatch">
+      <img src="satin.jpeg" alt="Acrylic Texture Finish" class="color-swatch">
+      <img src="inter.jfif" alt="Acrylic Texture Finish" class="color-swatch">
+      <img src="image1.jpeg" alt="Acrylic Texture Finish" class="color-swatch">
+      <img src="gravitex.jpeg" alt="Acrylic Texture Finish" class="color-swatch">
+      <img src="rm4.jfif" alt="Acrylic Texture Finish" class="color-swatch">
+    </div>
+  </div>
+
+  <div class="color-category">
+    <h2>Emulsion & Gloss Enamel</h2>
+    <div class="color-grid">
+      <img src="image2.jpeg" alt="Emulsion & Gloss Enamel" class="color-swatch">
+      <img src="screeding.jpeg" alt="Emulsion & Gloss Enamel" class="color-swatch">
+      <img src="image3.jpeg" alt="Emulsion & Gloss Enamel" class="color-swatch">
+      <img src="matte.jpeg" alt="Emulsion & Gloss Enamel" class="color-swatch">
+      <img src="interior.jfif" alt="Emulsion & Gloss Enamel" class="color-swatch">
+      <img src="inter.jfif" alt="Emulsion & Gloss Enamel" class="color-swatch">
+    </div>
+  </div>
+
+  <div class="color-category">
+    <h2>Trowel Paint</h2>
+    <div class="color-grid">
+      <img src="image4.jpeg" alt="Trowel Paint" class="color-swatch">
+      <img src="marble.jpeg" alt="Trowel Paint" class="color-swatch">
+      <img src="logo1.png" alt="Trowel Paint" class="color-swatch">
+      <img src="matte1.jpeg" alt="Trowel Paint" class="color-swatch">
+      <img src="metal.webp" alt="Trowel Paint" class="color-swatch">
+      <img src="wood.jfif" alt="Trowel Paint" class="color-swatch">
+    </div>
+  </div>
+
+  <button class="back-btn" onclick="window.history.back()">Back to Products</button>
+</section>
+
+<script src="script1.js"></script>
+</body>
+</html></content>
+<parameter name="filePath">c:\Users\USER\OneDrive\Desktop\paintweb\colors.html

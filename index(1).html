@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primeflush</title>
+  <link rel="stylesheet" href="styles1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="logo.jpeg" alt="Prime Flush Logo">
+    </div>
+
+    <!-- MENU -->
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="index(1).html">Products</a>
+      <a href="index(2).html">About Us</a>
+      <a href="index(3).html">Testimonials</a>
+      <a href="index(4).html">Contact</a>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Our Paint Products</h1>
+    <p>High-Quality Paints for Every Surface</p>
+    <button id="freeDeliveryBtn">Get a Free Delivery Nationwide</button>
+  </div>
+</section>
+
+<!-- CATEGORY BUTTONS -->
+<section class="categories">
+  <button class="btn orange">Interior Paints</button>
+  <button class="btn red">Exterior Paints</button>
+  <button class="btn purple">Wood & Metal Paints</button>
+  <button class="btn green">Specialty Coatings</button>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section class="product">
+
+  <!-- INTERIOR -->
+  <div class="product-row">
+    <div class="text">
+      <h2>Interior Paints</h2>
+      <p>Perfect Colors for Your Indoor Spaces</p>
+
+      <ul>
+        <li>✔ Smooth and durable application</li>
+        <li>✔ Low odor and quick drying</li>
+        <li>✔ Available in matte, eggshell, satin</li>
+      </ul>
+
+      <a href="acrylic-colors.html" class="view-btn">View Colors</a>
+    </div>
+
+    <div class="image">
+      <img src="paintroom.jpg">
+    </div>
+  </div>
+
+  <!-- EXTERIOR -->
+  <div class="product-row reverse">
+    <div class="image">
+      <img src="rm6.jpg">
+    </div>
+
+    <div class="text">
+      <h2>Exterior Paints</h2>
+      <p>Durable Protection for Outside Surfaces</p>
+
+      <ul>
+        <li>✔ Weather-resistant and long-lasting</li>
+        <li>✔ Protects against UV rays</li>
+        <li>✔ Ideal for siding, doors, trims</li>
+      </ul>
+
+      <a href="emulsion-colors.html" class="view-btn">View Colors</a>
+
+    </div>
+  </div>
+
+  <!-- WOOD -->
+  <div class="product-row">
+    <div class="text">
+      <h2>Wood & Metal Paints</h2>
+      <p>Durable Finishes for Special Surfaces</p>
+
+      <ul>
+        <li>✔ Provides protective coatings</li>
+        <li>✔ Resistant to rust & chipping</li>
+        <li>✔ Ideal for furniture & fixtures</li>
+      </ul>
+
+      <a href="trowel-colors.html" class="view-btn">View Colors</a>
+    </div>
+
+    <div class="image">
+      <img src="paintgate.png">
+    </div>
+  </div>
+
+</section>
+
+
+<section class="products-section">
+
+  <h2>We Produce</h2>
+
+  <div class="products-grid" id="productsGrid">
+
+    <!-- ALWAYS VISIBLE -->
+    <div class="product-card">
+      <img src="IMG_9294.JPEG">
+      <p>Emulsion</p>
+      <h2>#16,500</h2>
+    </div>
+
+    <div class="product-card">
+      <img src="IMG_9294.JPEG">
+      <p>Texcoat</p>
+      <h2>#25,000</h2>
+    </div>
+
+    <div class="product-card">
+      <img src="IMG_9294.JPEG">
+      <p>Matte</p>
+      <h2>#30,000</h2>
+    </div>
+ 
+    <!-- HIDDEN INITIALLY -->
+    <div class="product-card hidden">
+      <img src="IMG_9294.JPEG">
+      <p>Satin Silk</p>
+      <h2>#70,000</h2>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="IMG_9294.JPEG">
+      <p>Gravitex</p>
+      <h2>#35,000</h2>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="IMG_9294.JPEG">
+      <p>Screeding Paint</p>
+      <h2>14,000</h2>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="IMG_9294.JPEG">
+      <p>Marble Trowel</p>
+      <h2>#30,000</h2>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="IMG_9294.JPEG">
+      <p>Stucco paint</p>
+      <h2>#50,000</h2>
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <div class="btn-container">
+    <button id="toggleBtn">View More</button>
+    <button id="selectProductsBtn">Select Products</button>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <a href="tel:+2347073619071" class="cta-button">ORDER NOW</a>
+</section>
+
+<!-- CHECKOUT MODAL -->
+<div id="checkoutModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Select Products to Order</h2>
+    <form id="checkoutForm">
+      <div id="productList" class="product-list">
+        <!-- Products will be populated here -->
+      </div>
+      <button type="submit" class="order-btn">Order Selected Products</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- COMPANY INFO -->
+    <div class="footer-col">
+      <h2>Prime Flush Global Resources</h2>
+      <p>
+        We provide top-notch paint solutions for residential and commercial projects.
+        Your trusted paint partner.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index(1).html">Products</a></li>
+        <li><a href="index(2).html">About Us</a></li>
+        <li><a href="index(3).html">Testimonials</a></li>
+        <li><a href="index(4).html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="emulsion-colors.html">Emulsion & Texcoat</a></li>
+        <li><a href="acrylic-colors.html">Matte & Satin Silk</a></li>
+        <li><a href="emulsion-colors.html">Gravitex & Screeding Paint</a></li>
+        <li><a href="trowel-colors.html">Marble Trowel</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT & SOCIAL -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <p>Email: Primeflushglobal@gmail.com</p>
+      <p>Phone: +234 707 361 9071</p>
+      <p>Head office: 48 Oduande Building Materials, Lagos State</p>
+      <p>Branch Office 1: 4 Balogun Medina, Lagos State</p>
+      <p>Branch Office 2: Urban Shelter Resentlement Apo, Abuja </p>
+
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/1Gg4hdzv8M/"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/primeflushglobal?igsh=MW0xZjdreXNrNG1jdQ=="><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-col newsletter">
+      <h3>Subscribe</h3>
+      <p>Get updates and latest offers</p>
+      <input type="email" id="emailInput" placeholder="Enter your email">
+      <button onclick="subscribe()">Subscribe</button>
+    </div>
+
+  </div>
+
+  <script>
+    const whatsappPhone = '2347073619071';
+
+    document.querySelectorAll('.products-grid .product-card').forEach(card => {
+      const productName = card.querySelector('p')?.textContent.trim() || 'paint product';
+      const amountEl = card.querySelector('h2');
+      if (!amountEl) return;
+
+      amountEl.classList.add('clickable-amount');
+      amountEl.title = 'Click to request conversion via WhatsApp';
+
+      amountEl.addEventListener('click', () => {
+        const amount = amountEl.textContent.trim();
+        const text = `Hello! I would like a conversion for ${productName} (amount ${amount}). Please assist.`;
+        const url = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+      });
+
+      const controls = document.createElement('div');
+      controls.className = 'conversion-controls';
+
+      const qtyInput = document.createElement('input');
+      qtyInput.type = 'number';
+      qtyInput.min = '0';
+      qtyInput.step = '0.01';
+      qtyInput.placeholder = 'Quantity';
+      qtyInput.title = 'Enter quantity';
+
+      const colorsWrapper = document.createElement('div');
+      colorsWrapper.className = 'colors-wrapper';
+
+      const colorsDetails = document.createElement('details');
+      colorsDetails.className = 'color-details';
+
+      const colorsSummary = document.createElement('summary');
+      colorsSummary.textContent = 'Select colors';
+
+      const colorsOptions = document.createElement('div');
+      colorsOptions.className = 'color-options';
+
+      const colors = ['Beige', 'Grey', 'Dark grey', 'Silver grey', 'Cream', 'Bamboo', 'Cameo', 'Golden yellow', 'Lite blue', 'Pale blue', 'Off white', 'Milk white'];
+      colors.forEach(color => {
+        const label = document.createElement('label');
+        label.className = 'color-option';
+        const checkbox = document.createElement('input');
+        checkbox.type = 'checkbox';
+        checkbox.value = color;
+        checkbox.name = 'colors';
+        label.appendChild(checkbox);
+        label.append(color);
+        colorsOptions.appendChild(label);
+      });
+
+      colorsDetails.appendChild(colorsSummary);
+      colorsDetails.appendChild(colorsOptions);
+      colorsWrapper.appendChild(colorsDetails);
+
+      const convertBtn = document.createElement('button');
+      convertBtn.textContent = 'WhatsApp Conversion';
+      convertBtn.type = 'button';
+
+      convertBtn.addEventListener('click', () => {
+        const amount = amountEl.textContent.trim();
+        const quantity = qtyInput.value.trim();
+        const selectedColors = Array.from(colorsWrapper.querySelectorAll('input[type=checkbox]:checked')).map(cb => cb.value);
+
+        let text = `Hello! I need a conversion for ${productName} (amount ${amount})`;
+        if (quantity) text += `, quantity ${quantity}`;
+        if (selectedColors.length) text += `, colors: ${selectedColors.join(', ')}`;
+        text += '. Please assist with pricing and volumes.';
+
+        const url = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+      });
+
+      controls.appendChild(qtyInput);
+      controls.appendChild(colorsWrapper);
+      controls.appendChild(convertBtn);
+      card.appendChild(controls);
+    });
+
+    const toggleBtn = document.getElementById('toggleBtn');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const hiddenCards = document.querySelectorAll('.products-grid .product-card.hidden');
+
+        if (hiddenCards.length > 0) {
+          hiddenCards.forEach(card => card.classList.remove('hidden'));
+          toggleBtn.textContent = 'View Less';
+
+          const firstNewCard = hiddenCards[0];
+          firstNewCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          const allCards = document.querySelectorAll('.products-grid .product-card');
+          allCards.forEach((card, idx) => {
+            if (idx >= 3) card.classList.add('hidden');
+          });
+          toggleBtn.textContent = 'View More';
+          window.scrollTo({ top: document.querySelector('.products-section').offsetTop, behavior: 'smooth' });
+        }
+      });
+    }
+
+    // Select Products Button
+    const selectProductsBtn = document.getElementById('selectProductsBtn');
+    const checkoutModal = document.getElementById('checkoutModal');
+    const closeBtn = document.querySelector('.close');
+    const checkoutForm = document.getElementById('checkoutForm');
+    const productList = document.getElementById('productList');
+
+    if (selectProductsBtn) {
+      selectProductsBtn.addEventListener('click', () => {
+        // Populate product list
+        productList.innerHTML = '';
+        const colors = ['Beige', 'Grey', 'Dark grey', 'Silver grey', 'Cream', 'Bamboo', 'Cameo', 'Golden yellow', 'Lite blue', 'Pale blue', 'Off white', 'Milk white'];
+
+        document.querySelectorAll('.products-grid .product-card').forEach((card, index) => {
+          const productName = card.querySelector('p')?.textContent.trim() || 'paint product';
+          const amount = card.querySelector('h2')?.textContent.trim() || '';
+
+          const itemDiv = document.createElement('div');
+          itemDiv.className = 'product-item';
+
+          const headerDiv = document.createElement('div');
+          headerDiv.className = 'product-item-header';
+
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+          checkbox.id = `product-${index}`;
+          checkbox.value = `${productName} (${amount})`;
+
+          const label = document.createElement('label');
+          label.htmlFor = `product-${index}`;
+          label.textContent = `${productName} - ${amount}`;
+
+          headerDiv.appendChild(checkbox);
+          headerDiv.appendChild(label);
+
+          const colorOptions = document.createElement('div');
+          colorOptions.className = 'product-color-options hidden';
+
+          const colorTitle = document.createElement('div');
+          colorTitle.className = 'color-title';
+          colorTitle.textContent = 'Select colors for this product:';
+          colorOptions.appendChild(colorTitle);
+
+          const colorList = document.createElement('div');
+          colorList.className = 'color-list';
+
+          colors.forEach(color => {
+            const colorLabel = document.createElement('label');
+            colorLabel.className = 'color-choice';
+
+            const colorCheckbox = document.createElement('input');
+            colorCheckbox.type = 'checkbox';
+            colorCheckbox.value = color;
+            colorCheckbox.name = `product-${index}-color`;
+
+            colorLabel.appendChild(colorCheckbox);
+            colorLabel.append(color);
+            colorList.appendChild(colorLabel);
+          });
+
+          colorOptions.appendChild(colorList);
+
+          checkbox.addEventListener('change', () => {
+            colorOptions.classList.toggle('hidden', !checkbox.checked);
+          });
+
+          itemDiv.appendChild(headerDiv);
+          itemDiv.appendChild(colorOptions);
+          productList.appendChild(itemDiv);
+        });
+
+        checkoutModal.style.display = 'block';
+      });
+    }
+
+    // Close modal
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => {
+        checkoutModal.style.display = 'none';
+      });
+    }
+
+    window.addEventListener('click', (event) => {
+      if (event.target === checkoutModal) {
+        checkoutModal.style.display = 'none';
+      }
+    });
+
+    // Handle form submit
+    if (checkoutForm) {
+      checkoutForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const selectedProducts = Array.from(productList.querySelectorAll('.product-item')).map(item => {
+          const productCheckbox = item.querySelector('.product-item-header input[type=checkbox]');
+          if (!productCheckbox || !productCheckbox.checked) return null;
+
+          const productLabel = item.querySelector('.product-item-header label')?.textContent || productCheckbox.value;
+          const selectedColors = Array.from(item.querySelectorAll('.color-list input[type=checkbox]:checked')).map(cb => cb.value);
+          return selectedColors.length ? `${productLabel} [colors: ${selectedColors.join(', ')}]` : productLabel;
+        }).filter(Boolean);
+
+        if (selectedProducts.length === 0) {
+          alert('Please select at least one product.');
+          return;
+        }
+
+        const text = `Hello! I would like to order the following products: ${selectedProducts.join(', ')}. Please assist with the order.`;
+        const url = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+        checkoutModal.style.display = 'none';
+      });
+    }
+  </script>
+  <script src="script1.js"></script>
+</html>
